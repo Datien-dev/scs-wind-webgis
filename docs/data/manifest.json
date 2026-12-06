@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-12-06 09:45 UTC",
-  "t0_utc": "2026-12-06 00:00 UTC",
-  "data_source": "MetOp-B/C ASCAT NRT (12,540 pts) + ECMWF IFS",
+  "updated_utc": "2026-12-06 21:36 UTC",
+  "t0_utc": "2026-12-06 12:00 UTC",
+  "data_source": "MetOp-B/C ASCAT NRT (11,150 pts) + ECMWF IFS",
   "bounds": [
     [
       5.0,
@@ -15,611 +15,611 @@
   "steps": [
     {
       "lead_h": 0,
-      "label_vn": "06/12 07:00 (VN)",
-      "label_utc": "06 Dec 00:00 UTC",
+      "label_vn": "06/12 19:00 (VN)",
+      "label_utc": "06 Dec 12:00 UTC",
       "is_anchor": true,
       "heatmap_png": "data/wind_0h.png",
       "velocity_json": "data/velocity_0h.json",
-      "max_wind_ms": 12.4,
+      "max_wind_ms": 10.4,
       "stations": [
         {
           "name": "Bạch Long Vĩ",
           "lat": 20.13,
           "lon": 107.72,
-          "w_ms": 5.1,
-          "dir_deg": 9.0
+          "w_ms": 5.9,
+          "dir_deg": 345.0
         },
         {
           "name": "Hoàng Sa",
           "lat": 16.53,
           "lon": 111.62,
-          "w_ms": 1.7,
-          "dir_deg": 253.0
+          "w_ms": 5.2,
+          "dir_deg": 299.0
         },
         {
           "name": "Đà Nẵng",
           "lat": 16.07,
           "lon": 108.22,
-          "w_ms": 1.1,
-          "dir_deg": 323.0
+          "w_ms": 2.3,
+          "dir_deg": 271.0
         },
         {
           "name": "Phú Quý",
           "lat": 10.52,
           "lon": 108.93,
           "w_ms": 3.1,
-          "dir_deg": 221.0
+          "dir_deg": 251.0
         },
         {
           "name": "Trường Sa",
           "lat": 8.64,
           "lon": 111.92,
-          "w_ms": 3.4,
-          "dir_deg": 327.0
+          "w_ms": 2.1,
+          "dir_deg": 286.0
         },
         {
           "name": "Côn Đảo",
           "lat": 8.68,
           "lon": 106.6,
-          "w_ms": 4.7,
-          "dir_deg": 260.0
+          "w_ms": 2.3,
+          "dir_deg": 265.0
         },
         {
           "name": "Hải Phòng",
           "lat": 20.85,
           "lon": 106.68,
-          "w_ms": 3.8,
-          "dir_deg": 10.0
+          "w_ms": 4.2,
+          "dir_deg": 344.0
         },
         {
           "name": "TP. Hồ Chí Minh",
           "lat": 10.77,
           "lon": 106.7,
-          "w_ms": 1.5,
-          "dir_deg": 275.0
+          "w_ms": 2.0,
+          "dir_deg": 354.0
         }
       ]
     },
     {
       "lead_h": 3,
-      "label_vn": "06/12 10:00 (VN)",
-      "label_utc": "06 Dec 03:00 UTC",
+      "label_vn": "06/12 22:00 (VN)",
+      "label_utc": "06 Dec 15:00 UTC",
       "is_anchor": false,
       "heatmap_png": "data/wind_3h.png",
       "velocity_json": "data/velocity_3h.json",
-      "max_wind_ms": 11.2,
+      "max_wind_ms": 9.6,
       "stations": [
         {
           "name": "Bạch Long Vĩ",
           "lat": 20.13,
           "lon": 107.72,
           "w_ms": 4.8,
-          "dir_deg": 6.0
+          "dir_deg": 334.0
         },
         {
           "name": "Hoàng Sa",
           "lat": 16.53,
           "lon": 111.62,
-          "w_ms": 2.0,
-          "dir_deg": 260.0
+          "w_ms": 5.3,
+          "dir_deg": 303.0
         },
         {
           "name": "Đà Nẵng",
           "lat": 16.07,
           "lon": 108.22,
-          "w_ms": 1.2,
-          "dir_deg": 325.0
+          "w_ms": 2.3,
+          "dir_deg": 272.0
         },
         {
           "name": "Phú Quý",
           "lat": 10.52,
           "lon": 108.93,
           "w_ms": 2.8,
-          "dir_deg": 225.0
+          "dir_deg": 256.0
         },
         {
           "name": "Trường Sa",
           "lat": 8.64,
           "lon": 111.92,
-          "w_ms": 3.3,
-          "dir_deg": 327.0
+          "w_ms": 2.2,
+          "dir_deg": 290.0
         },
         {
           "name": "Côn Đảo",
           "lat": 8.68,
           "lon": 106.6,
-          "w_ms": 4.4,
-          "dir_deg": 261.0
+          "w_ms": 2.1,
+          "dir_deg": 273.0
         },
         {
           "name": "Hải Phòng",
           "lat": 20.85,
           "lon": 106.68,
           "w_ms": 3.5,
-          "dir_deg": 7.0
+          "dir_deg": 334.0
         },
         {
           "name": "TP. Hồ Chí Minh",
           "lat": 10.77,
           "lon": 106.7,
-          "w_ms": 1.5,
-          "dir_deg": 280.0
+          "w_ms": 2.2,
+          "dir_deg": 354.0
         }
       ]
     },
     {
       "lead_h": 6,
-      "label_vn": "06/12 13:00 (VN)",
-      "label_utc": "06 Dec 06:00 UTC",
+      "label_vn": "07/12 01:00 (VN)",
+      "label_utc": "06 Dec 18:00 UTC",
       "is_anchor": false,
       "heatmap_png": "data/wind_6h.png",
       "velocity_json": "data/velocity_6h.json",
-      "max_wind_ms": 10.2,
+      "max_wind_ms": 8.9,
       "stations": [
         {
           "name": "Bạch Long Vĩ",
           "lat": 20.13,
           "lon": 107.72,
-          "w_ms": 4.4,
-          "dir_deg": 3.0
+          "w_ms": 4.1,
+          "dir_deg": 319.0
         },
         {
           "name": "Hoàng Sa",
           "lat": 16.53,
           "lon": 111.62,
-          "w_ms": 2.3,
-          "dir_deg": 266.0
+          "w_ms": 5.4,
+          "dir_deg": 306.0
         },
         {
           "name": "Đà Nẵng",
           "lat": 16.07,
           "lon": 108.22,
-          "w_ms": 1.3,
-          "dir_deg": 327.0
+          "w_ms": 2.3,
+          "dir_deg": 274.0
         },
         {
           "name": "Phú Quý",
           "lat": 10.52,
           "lon": 108.93,
-          "w_ms": 2.6,
-          "dir_deg": 229.0
+          "w_ms": 2.5,
+          "dir_deg": 260.0
         },
         {
           "name": "Trường Sa",
           "lat": 8.64,
           "lon": 111.92,
-          "w_ms": 3.2,
-          "dir_deg": 325.0
+          "w_ms": 2.2,
+          "dir_deg": 294.0
         },
         {
           "name": "Côn Đảo",
           "lat": 8.68,
           "lon": 106.6,
-          "w_ms": 4.1,
-          "dir_deg": 262.0
+          "w_ms": 2.0,
+          "dir_deg": 281.0
         },
         {
           "name": "Hải Phòng",
           "lat": 20.85,
           "lon": 106.68,
-          "w_ms": 3.2,
-          "dir_deg": 3.0
+          "w_ms": 2.9,
+          "dir_deg": 321.0
         },
         {
           "name": "TP. Hồ Chí Minh",
           "lat": 10.77,
           "lon": 106.7,
-          "w_ms": 1.5,
-          "dir_deg": 285.0
+          "w_ms": 2.3,
+          "dir_deg": 353.0
         }
       ]
     },
     {
       "lead_h": 9,
-      "label_vn": "06/12 16:00 (VN)",
-      "label_utc": "06 Dec 09:00 UTC",
+      "label_vn": "07/12 04:00 (VN)",
+      "label_utc": "06 Dec 21:00 UTC",
       "is_anchor": false,
       "heatmap_png": "data/wind_9h.png",
       "velocity_json": "data/velocity_9h.json",
-      "max_wind_ms": 9.5,
+      "max_wind_ms": 8.5,
       "stations": [
         {
           "name": "Bạch Long Vĩ",
           "lat": 20.13,
           "lon": 107.72,
-          "w_ms": 4.1,
-          "dir_deg": 0.0
+          "w_ms": 3.7,
+          "dir_deg": 304.0
         },
         {
           "name": "Hoàng Sa",
           "lat": 16.53,
           "lon": 111.62,
-          "w_ms": 2.6,
-          "dir_deg": 269.0
+          "w_ms": 5.5,
+          "dir_deg": 309.0
         },
         {
           "name": "Đà Nẵng",
           "lat": 16.07,
           "lon": 108.22,
-          "w_ms": 1.4,
-          "dir_deg": 327.0
+          "w_ms": 2.3,
+          "dir_deg": 275.0
         },
         {
           "name": "Phú Quý",
           "lat": 10.52,
           "lon": 108.93,
-          "w_ms": 2.4,
-          "dir_deg": 234.0
+          "w_ms": 2.3,
+          "dir_deg": 265.0
         },
         {
           "name": "Trường Sa",
           "lat": 8.64,
           "lon": 111.92,
-          "w_ms": 3.2,
-          "dir_deg": 323.0
+          "w_ms": 2.3,
+          "dir_deg": 296.0
         },
         {
           "name": "Côn Đảo",
           "lat": 8.68,
           "lon": 106.6,
-          "w_ms": 3.9,
-          "dir_deg": 263.0
+          "w_ms": 1.9,
+          "dir_deg": 289.0
         },
         {
           "name": "Hải Phòng",
           "lat": 20.85,
           "lon": 106.68,
-          "w_ms": 2.9,
-          "dir_deg": 359.0
+          "w_ms": 2.7,
+          "dir_deg": 306.0
         },
         {
           "name": "TP. Hồ Chí Minh",
           "lat": 10.77,
           "lon": 106.7,
-          "w_ms": 1.5,
-          "dir_deg": 289.0
+          "w_ms": 2.4,
+          "dir_deg": 352.0
         }
       ]
     },
     {
       "lead_h": 12,
-      "label_vn": "06/12 19:00 (VN)",
-      "label_utc": "06 Dec 12:00 UTC",
+      "label_vn": "07/12 07:00 (VN)",
+      "label_utc": "07 Dec 00:00 UTC",
       "is_anchor": true,
       "heatmap_png": "data/wind_12h.png",
       "velocity_json": "data/velocity_12h.json",
-      "max_wind_ms": 9.0,
-      "stations": [
-        {
-          "name": "Bạch Long Vĩ",
-          "lat": 20.13,
-          "lon": 107.72,
-          "w_ms": 3.8,
-          "dir_deg": 357.0
-        },
-        {
-          "name": "Hoàng Sa",
-          "lat": 16.53,
-          "lon": 111.62,
-          "w_ms": 2.7,
-          "dir_deg": 271.0
-        },
-        {
-          "name": "Đà Nẵng",
-          "lat": 16.07,
-          "lon": 108.22,
-          "w_ms": 1.5,
-          "dir_deg": 327.0
-        },
-        {
-          "name": "Phú Quý",
-          "lat": 10.52,
-          "lon": 108.93,
-          "w_ms": 2.3,
-          "dir_deg": 238.0
-        },
-        {
-          "name": "Trường Sa",
-          "lat": 8.64,
-          "lon": 111.92,
-          "w_ms": 3.1,
-          "dir_deg": 321.0
-        },
-        {
-          "name": "Côn Đảo",
-          "lat": 8.68,
-          "lon": 106.6,
-          "w_ms": 3.7,
-          "dir_deg": 263.0
-        },
-        {
-          "name": "Hải Phòng",
-          "lat": 20.85,
-          "lon": 106.68,
-          "w_ms": 2.7,
-          "dir_deg": 355.0
-        },
-        {
-          "name": "TP. Hồ Chí Minh",
-          "lat": 10.77,
-          "lon": 106.7,
-          "w_ms": 1.5,
-          "dir_deg": 292.0
-        }
-      ]
-    },
-    {
-      "lead_h": 15,
-      "label_vn": "06/12 22:00 (VN)",
-      "label_utc": "06 Dec 15:00 UTC",
-      "is_anchor": false,
-      "heatmap_png": "data/wind_15h.png",
-      "velocity_json": "data/velocity_15h.json",
-      "max_wind_ms": 8.7,
-      "stations": [
-        {
-          "name": "Bạch Long Vĩ",
-          "lat": 20.13,
-          "lon": 107.72,
-          "w_ms": 3.6,
-          "dir_deg": 354.0
-        },
-        {
-          "name": "Hoàng Sa",
-          "lat": 16.53,
-          "lon": 111.62,
-          "w_ms": 2.8,
-          "dir_deg": 273.0
-        },
-        {
-          "name": "Đà Nẵng",
-          "lat": 16.07,
-          "lon": 108.22,
-          "w_ms": 1.6,
-          "dir_deg": 326.0
-        },
-        {
-          "name": "Phú Quý",
-          "lat": 10.52,
-          "lon": 108.93,
-          "w_ms": 2.2,
-          "dir_deg": 242.0
-        },
-        {
-          "name": "Trường Sa",
-          "lat": 8.64,
-          "lon": 111.92,
-          "w_ms": 3.0,
-          "dir_deg": 319.0
-        },
-        {
-          "name": "Côn Đảo",
-          "lat": 8.68,
-          "lon": 106.6,
-          "w_ms": 3.6,
-          "dir_deg": 263.0
-        },
-        {
-          "name": "Hải Phòng",
-          "lat": 20.85,
-          "lon": 106.68,
-          "w_ms": 2.4,
-          "dir_deg": 350.0
-        },
-        {
-          "name": "TP. Hồ Chí Minh",
-          "lat": 10.77,
-          "lon": 106.7,
-          "w_ms": 1.6,
-          "dir_deg": 294.0
-        }
-      ]
-    },
-    {
-      "lead_h": 18,
-      "label_vn": "07/12 01:00 (VN)",
-      "label_utc": "06 Dec 18:00 UTC",
-      "is_anchor": false,
-      "heatmap_png": "data/wind_18h.png",
-      "velocity_json": "data/velocity_18h.json",
-      "max_wind_ms": 8.4,
-      "stations": [
-        {
-          "name": "Bạch Long Vĩ",
-          "lat": 20.13,
-          "lon": 107.72,
-          "w_ms": 3.4,
-          "dir_deg": 351.0
-        },
-        {
-          "name": "Hoàng Sa",
-          "lat": 16.53,
-          "lon": 111.62,
-          "w_ms": 2.9,
-          "dir_deg": 274.0
-        },
-        {
-          "name": "Đà Nẵng",
-          "lat": 16.07,
-          "lon": 108.22,
-          "w_ms": 1.7,
-          "dir_deg": 325.0
-        },
-        {
-          "name": "Phú Quý",
-          "lat": 10.52,
-          "lon": 108.93,
-          "w_ms": 2.2,
-          "dir_deg": 245.0
-        },
-        {
-          "name": "Trường Sa",
-          "lat": 8.64,
-          "lon": 111.92,
-          "w_ms": 2.9,
-          "dir_deg": 315.0
-        },
-        {
-          "name": "Côn Đảo",
-          "lat": 8.68,
-          "lon": 106.6,
-          "w_ms": 3.5,
-          "dir_deg": 262.0
-        },
-        {
-          "name": "Hải Phòng",
-          "lat": 20.85,
-          "lon": 106.68,
-          "w_ms": 2.3,
-          "dir_deg": 345.0
-        },
-        {
-          "name": "TP. Hồ Chí Minh",
-          "lat": 10.77,
-          "lon": 106.7,
-          "w_ms": 1.6,
-          "dir_deg": 295.0
-        }
-      ]
-    },
-    {
-      "lead_h": 21,
-      "label_vn": "07/12 04:00 (VN)",
-      "label_utc": "06 Dec 21:00 UTC",
-      "is_anchor": false,
-      "heatmap_png": "data/wind_21h.png",
-      "velocity_json": "data/velocity_21h.json",
       "max_wind_ms": 8.2,
       "stations": [
         {
           "name": "Bạch Long Vĩ",
           "lat": 20.13,
           "lon": 107.72,
-          "w_ms": 3.2,
-          "dir_deg": 348.0
+          "w_ms": 3.6,
+          "dir_deg": 291.0
         },
         {
           "name": "Hoàng Sa",
           "lat": 16.53,
           "lon": 111.62,
-          "w_ms": 3.0,
-          "dir_deg": 275.0
+          "w_ms": 5.4,
+          "dir_deg": 310.0
         },
         {
           "name": "Đà Nẵng",
           "lat": 16.07,
           "lon": 108.22,
-          "w_ms": 1.7,
-          "dir_deg": 323.0
+          "w_ms": 2.3,
+          "dir_deg": 276.0
         },
         {
           "name": "Phú Quý",
           "lat": 10.52,
           "lon": 108.93,
-          "w_ms": 2.1,
-          "dir_deg": 249.0
+          "w_ms": 2.2,
+          "dir_deg": 269.0
         },
         {
           "name": "Trường Sa",
           "lat": 8.64,
           "lon": 111.92,
-          "w_ms": 2.9,
-          "dir_deg": 312.0
+          "w_ms": 2.3,
+          "dir_deg": 298.0
         },
         {
           "name": "Côn Đảo",
           "lat": 8.68,
           "lon": 106.6,
-          "w_ms": 3.4,
-          "dir_deg": 262.0
+          "w_ms": 1.9,
+          "dir_deg": 295.0
         },
         {
           "name": "Hải Phòng",
           "lat": 20.85,
           "lon": 106.68,
-          "w_ms": 2.1,
-          "dir_deg": 338.0
+          "w_ms": 2.6,
+          "dir_deg": 292.0
         },
         {
           "name": "TP. Hồ Chí Minh",
           "lat": 10.77,
           "lon": 106.7,
-          "w_ms": 1.7,
-          "dir_deg": 295.0
+          "w_ms": 2.5,
+          "dir_deg": 350.0
         }
       ]
     },
     {
-      "lead_h": 24,
-      "label_vn": "07/12 07:00 (VN)",
-      "label_utc": "07 Dec 00:00 UTC",
-      "is_anchor": true,
-      "heatmap_png": "data/wind_24h.png",
-      "velocity_json": "data/velocity_24h.json",
+      "lead_h": 15,
+      "label_vn": "07/12 10:00 (VN)",
+      "label_utc": "07 Dec 03:00 UTC",
+      "is_anchor": false,
+      "heatmap_png": "data/wind_15h.png",
+      "velocity_json": "data/velocity_15h.json",
       "max_wind_ms": 8.0,
       "stations": [
         {
           "name": "Bạch Long Vĩ",
           "lat": 20.13,
           "lon": 107.72,
-          "w_ms": 3.0,
-          "dir_deg": 344.0
+          "w_ms": 3.6,
+          "dir_deg": 282.0
         },
         {
           "name": "Hoàng Sa",
           "lat": 16.53,
           "lon": 111.62,
-          "w_ms": 3.1,
-          "dir_deg": 275.0
+          "w_ms": 5.4,
+          "dir_deg": 311.0
         },
         {
           "name": "Đà Nẵng",
           "lat": 16.07,
           "lon": 108.22,
-          "w_ms": 1.8,
-          "dir_deg": 322.0
+          "w_ms": 2.3,
+          "dir_deg": 278.0
         },
         {
           "name": "Phú Quý",
           "lat": 10.52,
           "lon": 108.93,
           "w_ms": 2.1,
-          "dir_deg": 252.0
+          "dir_deg": 273.0
         },
         {
           "name": "Trường Sa",
           "lat": 8.64,
           "lon": 111.92,
-          "w_ms": 2.8,
-          "dir_deg": 307.0
+          "w_ms": 2.3,
+          "dir_deg": 298.0
         },
         {
           "name": "Côn Đảo",
           "lat": 8.68,
           "lon": 106.6,
-          "w_ms": 3.4,
-          "dir_deg": 261.0
+          "w_ms": 2.0,
+          "dir_deg": 299.0
         },
         {
           "name": "Hải Phòng",
           "lat": 20.85,
           "lon": 106.68,
-          "w_ms": 1.9,
-          "dir_deg": 331.0
+          "w_ms": 2.7,
+          "dir_deg": 281.0
         },
         {
           "name": "TP. Hồ Chí Minh",
           "lat": 10.77,
           "lon": 106.7,
-          "w_ms": 1.7,
-          "dir_deg": 295.0
+          "w_ms": 2.5,
+          "dir_deg": 348.0
+        }
+      ]
+    },
+    {
+      "lead_h": 18,
+      "label_vn": "07/12 13:00 (VN)",
+      "label_utc": "07 Dec 06:00 UTC",
+      "is_anchor": false,
+      "heatmap_png": "data/wind_18h.png",
+      "velocity_json": "data/velocity_18h.json",
+      "max_wind_ms": 7.8,
+      "stations": [
+        {
+          "name": "Bạch Long Vĩ",
+          "lat": 20.13,
+          "lon": 107.72,
+          "w_ms": 3.7,
+          "dir_deg": 274.0
+        },
+        {
+          "name": "Hoàng Sa",
+          "lat": 16.53,
+          "lon": 111.62,
+          "w_ms": 5.3,
+          "dir_deg": 312.0
+        },
+        {
+          "name": "Đà Nẵng",
+          "lat": 16.07,
+          "lon": 108.22,
+          "w_ms": 2.3,
+          "dir_deg": 280.0
+        },
+        {
+          "name": "Phú Quý",
+          "lat": 10.52,
+          "lon": 108.93,
+          "w_ms": 2.0,
+          "dir_deg": 276.0
+        },
+        {
+          "name": "Trường Sa",
+          "lat": 8.64,
+          "lon": 111.92,
+          "w_ms": 2.2,
+          "dir_deg": 299.0
+        },
+        {
+          "name": "Côn Đảo",
+          "lat": 8.68,
+          "lon": 106.6,
+          "w_ms": 2.0,
+          "dir_deg": 302.0
+        },
+        {
+          "name": "Hải Phòng",
+          "lat": 20.85,
+          "lon": 106.68,
+          "w_ms": 2.8,
+          "dir_deg": 273.0
+        },
+        {
+          "name": "TP. Hồ Chí Minh",
+          "lat": 10.77,
+          "lon": 106.7,
+          "w_ms": 2.6,
+          "dir_deg": 345.0
+        }
+      ]
+    },
+    {
+      "lead_h": 21,
+      "label_vn": "07/12 16:00 (VN)",
+      "label_utc": "07 Dec 09:00 UTC",
+      "is_anchor": false,
+      "heatmap_png": "data/wind_21h.png",
+      "velocity_json": "data/velocity_21h.json",
+      "max_wind_ms": 7.6,
+      "stations": [
+        {
+          "name": "Bạch Long Vĩ",
+          "lat": 20.13,
+          "lon": 107.72,
+          "w_ms": 3.7,
+          "dir_deg": 268.0
+        },
+        {
+          "name": "Hoàng Sa",
+          "lat": 16.53,
+          "lon": 111.62,
+          "w_ms": 5.2,
+          "dir_deg": 312.0
+        },
+        {
+          "name": "Đà Nẵng",
+          "lat": 16.07,
+          "lon": 108.22,
+          "w_ms": 2.3,
+          "dir_deg": 282.0
+        },
+        {
+          "name": "Phú Quý",
+          "lat": 10.52,
+          "lon": 108.93,
+          "w_ms": 1.9,
+          "dir_deg": 279.0
+        },
+        {
+          "name": "Trường Sa",
+          "lat": 8.64,
+          "lon": 111.92,
+          "w_ms": 2.2,
+          "dir_deg": 300.0
+        },
+        {
+          "name": "Côn Đảo",
+          "lat": 8.68,
+          "lon": 106.6,
+          "w_ms": 2.0,
+          "dir_deg": 304.0
+        },
+        {
+          "name": "Hải Phòng",
+          "lat": 20.85,
+          "lon": 106.68,
+          "w_ms": 3.0,
+          "dir_deg": 266.0
+        },
+        {
+          "name": "TP. Hồ Chí Minh",
+          "lat": 10.77,
+          "lon": 106.7,
+          "w_ms": 2.7,
+          "dir_deg": 343.0
+        }
+      ]
+    },
+    {
+      "lead_h": 24,
+      "label_vn": "07/12 19:00 (VN)",
+      "label_utc": "07 Dec 12:00 UTC",
+      "is_anchor": true,
+      "heatmap_png": "data/wind_24h.png",
+      "velocity_json": "data/velocity_24h.json",
+      "max_wind_ms": 7.5,
+      "stations": [
+        {
+          "name": "Bạch Long Vĩ",
+          "lat": 20.13,
+          "lon": 107.72,
+          "w_ms": 3.9,
+          "dir_deg": 262.0
+        },
+        {
+          "name": "Hoàng Sa",
+          "lat": 16.53,
+          "lon": 111.62,
+          "w_ms": 5.2,
+          "dir_deg": 313.0
+        },
+        {
+          "name": "Đà Nẵng",
+          "lat": 16.07,
+          "lon": 108.22,
+          "w_ms": 2.3,
+          "dir_deg": 284.0
+        },
+        {
+          "name": "Phú Quý",
+          "lat": 10.52,
+          "lon": 108.93,
+          "w_ms": 1.8,
+          "dir_deg": 281.0
+        },
+        {
+          "name": "Trường Sa",
+          "lat": 8.64,
+          "lon": 111.92,
+          "w_ms": 2.2,
+          "dir_deg": 300.0
+        },
+        {
+          "name": "Côn Đảo",
+          "lat": 8.68,
+          "lon": 106.6,
+          "w_ms": 2.1,
+          "dir_deg": 306.0
+        },
+        {
+          "name": "Hải Phòng",
+          "lat": 20.85,
+          "lon": 106.68,
+          "w_ms": 3.2,
+          "dir_deg": 260.0
+        },
+        {
+          "name": "TP. Hồ Chí Minh",
+          "lat": 10.77,
+          "lon": 106.7,
+          "w_ms": 2.7,
+          "dir_deg": 341.0
         }
       ]
     },
     {
       "lead_h": 27,
-      "label_vn": "07/12 10:00 (VN)",
-      "label_utc": "07 Dec 03:00 UTC",
+      "label_vn": "07/12 22:00 (VN)",
+      "label_utc": "07 Dec 15:00 UTC",
       "is_anchor": false,
       "heatmap_png": "data/wind_27h.png",
       "velocity_json": "data/velocity_27h.json",
@@ -629,265 +629,265 @@
           "name": "Bạch Long Vĩ",
           "lat": 20.13,
           "lon": 107.72,
-          "w_ms": 2.8,
-          "dir_deg": 338.0
+          "w_ms": 4.2,
+          "dir_deg": 255.0
         },
         {
           "name": "Hoàng Sa",
           "lat": 16.53,
           "lon": 111.62,
-          "w_ms": 3.3,
-          "dir_deg": 274.0
+          "w_ms": 5.1,
+          "dir_deg": 313.0
         },
         {
           "name": "Đà Nẵng",
           "lat": 16.07,
           "lon": 108.22,
-          "w_ms": 1.9,
-          "dir_deg": 321.0
+          "w_ms": 2.3,
+          "dir_deg": 286.0
         },
         {
           "name": "Phú Quý",
           "lat": 10.52,
           "lon": 108.93,
-          "w_ms": 2.1,
-          "dir_deg": 255.0
+          "w_ms": 1.7,
+          "dir_deg": 285.0
         },
         {
           "name": "Trường Sa",
           "lat": 8.64,
           "lon": 111.92,
-          "w_ms": 2.7,
-          "dir_deg": 301.0
+          "w_ms": 2.2,
+          "dir_deg": 299.0
         },
         {
           "name": "Côn Đảo",
           "lat": 8.68,
           "lon": 106.6,
-          "w_ms": 3.2,
-          "dir_deg": 261.0
+          "w_ms": 2.1,
+          "dir_deg": 308.0
         },
         {
           "name": "Hải Phòng",
           "lat": 20.85,
           "lon": 106.68,
-          "w_ms": 1.8,
-          "dir_deg": 320.0
+          "w_ms": 3.5,
+          "dir_deg": 254.0
         },
         {
           "name": "TP. Hồ Chí Minh",
           "lat": 10.77,
           "lon": 106.7,
-          "w_ms": 1.8,
-          "dir_deg": 294.0
+          "w_ms": 2.7,
+          "dir_deg": 339.0
         }
       ]
     },
     {
       "lead_h": 30,
-      "label_vn": "07/12 13:00 (VN)",
-      "label_utc": "07 Dec 06:00 UTC",
+      "label_vn": "08/12 01:00 (VN)",
+      "label_utc": "07 Dec 18:00 UTC",
       "is_anchor": false,
       "heatmap_png": "data/wind_30h.png",
       "velocity_json": "data/velocity_30h.json",
-      "max_wind_ms": 7.7,
+      "max_wind_ms": 7.9,
       "stations": [
         {
           "name": "Bạch Long Vĩ",
           "lat": 20.13,
           "lon": 107.72,
-          "w_ms": 2.7,
-          "dir_deg": 332.0
+          "w_ms": 4.6,
+          "dir_deg": 250.0
         },
         {
           "name": "Hoàng Sa",
           "lat": 16.53,
           "lon": 111.62,
-          "w_ms": 3.4,
-          "dir_deg": 273.0
+          "w_ms": 5.0,
+          "dir_deg": 314.0
         },
         {
           "name": "Đà Nẵng",
           "lat": 16.07,
           "lon": 108.22,
-          "w_ms": 1.9,
-          "dir_deg": 320.0
+          "w_ms": 2.3,
+          "dir_deg": 289.0
         },
         {
           "name": "Phú Quý",
           "lat": 10.52,
           "lon": 108.93,
-          "w_ms": 2.1,
-          "dir_deg": 258.0
+          "w_ms": 1.6,
+          "dir_deg": 288.0
         },
         {
           "name": "Trường Sa",
           "lat": 8.64,
           "lon": 111.92,
-          "w_ms": 2.7,
-          "dir_deg": 294.0
+          "w_ms": 2.2,
+          "dir_deg": 297.0
         },
         {
           "name": "Côn Đảo",
           "lat": 8.68,
           "lon": 106.6,
-          "w_ms": 3.1,
-          "dir_deg": 261.0
+          "w_ms": 2.2,
+          "dir_deg": 310.0
         },
         {
           "name": "Hải Phòng",
           "lat": 20.85,
           "lon": 106.68,
-          "w_ms": 1.7,
-          "dir_deg": 307.0
+          "w_ms": 3.9,
+          "dir_deg": 248.0
         },
         {
           "name": "TP. Hồ Chí Minh",
           "lat": 10.77,
           "lon": 106.7,
-          "w_ms": 1.8,
-          "dir_deg": 294.0
+          "w_ms": 2.7,
+          "dir_deg": 338.0
         }
       ]
     },
     {
       "lead_h": 33,
-      "label_vn": "07/12 16:00 (VN)",
-      "label_utc": "07 Dec 09:00 UTC",
+      "label_vn": "08/12 04:00 (VN)",
+      "label_utc": "07 Dec 21:00 UTC",
       "is_anchor": false,
       "heatmap_png": "data/wind_33h.png",
       "velocity_json": "data/velocity_33h.json",
-      "max_wind_ms": 8.0,
-      "stations": [
-        {
-          "name": "Bạch Long Vĩ",
-          "lat": 20.13,
-          "lon": 107.72,
-          "w_ms": 2.5,
-          "dir_deg": 325.0
-        },
-        {
-          "name": "Hoàng Sa",
-          "lat": 16.53,
-          "lon": 111.62,
-          "w_ms": 3.6,
-          "dir_deg": 272.0
-        },
-        {
-          "name": "Đà Nẵng",
-          "lat": 16.07,
-          "lon": 108.22,
-          "w_ms": 2.0,
-          "dir_deg": 320.0
-        },
-        {
-          "name": "Phú Quý",
-          "lat": 10.52,
-          "lon": 108.93,
-          "w_ms": 2.1,
-          "dir_deg": 260.0
-        },
-        {
-          "name": "Trường Sa",
-          "lat": 8.64,
-          "lon": 111.92,
-          "w_ms": 2.6,
-          "dir_deg": 287.0
-        },
-        {
-          "name": "Côn Đảo",
-          "lat": 8.68,
-          "lon": 106.6,
-          "w_ms": 3.0,
-          "dir_deg": 261.0
-        },
-        {
-          "name": "Hải Phòng",
-          "lat": 20.85,
-          "lon": 106.68,
-          "w_ms": 1.7,
-          "dir_deg": 294.0
-        },
-        {
-          "name": "TP. Hồ Chí Minh",
-          "lat": 10.77,
-          "lon": 106.7,
-          "w_ms": 1.8,
-          "dir_deg": 294.0
-        }
-      ]
-    },
-    {
-      "lead_h": 36,
-      "label_vn": "07/12 19:00 (VN)",
-      "label_utc": "07 Dec 12:00 UTC",
-      "is_anchor": true,
-      "heatmap_png": "data/wind_36h.png",
-      "velocity_json": "data/velocity_36h.json",
       "max_wind_ms": 8.1,
       "stations": [
         {
           "name": "Bạch Long Vĩ",
           "lat": 20.13,
           "lon": 107.72,
-          "w_ms": 2.4,
-          "dir_deg": 319.0
+          "w_ms": 5.1,
+          "dir_deg": 246.0
         },
         {
           "name": "Hoàng Sa",
           "lat": 16.53,
           "lon": 111.62,
-          "w_ms": 3.6,
-          "dir_deg": 271.0
+          "w_ms": 4.8,
+          "dir_deg": 314.0
         },
         {
           "name": "Đà Nẵng",
           "lat": 16.07,
           "lon": 108.22,
-          "w_ms": 2.0,
-          "dir_deg": 319.0
+          "w_ms": 2.3,
+          "dir_deg": 292.0
         },
         {
           "name": "Phú Quý",
           "lat": 10.52,
           "lon": 108.93,
-          "w_ms": 2.2,
-          "dir_deg": 261.0
+          "w_ms": 1.6,
+          "dir_deg": 291.0
         },
         {
           "name": "Trường Sa",
           "lat": 8.64,
           "lon": 111.92,
-          "w_ms": 2.7,
-          "dir_deg": 280.0
+          "w_ms": 2.2,
+          "dir_deg": 294.0
         },
         {
           "name": "Côn Đảo",
           "lat": 8.68,
           "lon": 106.6,
-          "w_ms": 2.9,
-          "dir_deg": 261.0
+          "w_ms": 2.3,
+          "dir_deg": 311.0
         },
         {
           "name": "Hải Phòng",
           "lat": 20.85,
           "lon": 106.68,
-          "w_ms": 1.7,
-          "dir_deg": 283.0
+          "w_ms": 4.2,
+          "dir_deg": 244.0
         },
         {
           "name": "TP. Hồ Chí Minh",
           "lat": 10.77,
           "lon": 106.7,
-          "w_ms": 1.8,
-          "dir_deg": 293.0
+          "w_ms": 2.7,
+          "dir_deg": 337.0
+        }
+      ]
+    },
+    {
+      "lead_h": 36,
+      "label_vn": "08/12 07:00 (VN)",
+      "label_utc": "08 Dec 00:00 UTC",
+      "is_anchor": true,
+      "heatmap_png": "data/wind_36h.png",
+      "velocity_json": "data/velocity_36h.json",
+      "max_wind_ms": 8.2,
+      "stations": [
+        {
+          "name": "Bạch Long Vĩ",
+          "lat": 20.13,
+          "lon": 107.72,
+          "w_ms": 5.4,
+          "dir_deg": 243.0
+        },
+        {
+          "name": "Hoàng Sa",
+          "lat": 16.53,
+          "lon": 111.62,
+          "w_ms": 4.7,
+          "dir_deg": 314.0
+        },
+        {
+          "name": "Đà Nẵng",
+          "lat": 16.07,
+          "lon": 108.22,
+          "w_ms": 2.3,
+          "dir_deg": 294.0
+        },
+        {
+          "name": "Phú Quý",
+          "lat": 10.52,
+          "lon": 108.93,
+          "w_ms": 1.5,
+          "dir_deg": 292.0
+        },
+        {
+          "name": "Trường Sa",
+          "lat": 8.64,
+          "lon": 111.92,
+          "w_ms": 2.2,
+          "dir_deg": 291.0
+        },
+        {
+          "name": "Côn Đảo",
+          "lat": 8.68,
+          "lon": 106.6,
+          "w_ms": 2.3,
+          "dir_deg": 312.0
+        },
+        {
+          "name": "Hải Phòng",
+          "lat": 20.85,
+          "lon": 106.68,
+          "w_ms": 4.5,
+          "dir_deg": 241.0
+        },
+        {
+          "name": "TP. Hồ Chí Minh",
+          "lat": 10.77,
+          "lon": 106.7,
+          "w_ms": 2.7,
+          "dir_deg": 336.0
         }
       ]
     },
     {
       "lead_h": 39,
-      "label_vn": "07/12 22:00 (VN)",
-      "label_utc": "07 Dec 15:00 UTC",
+      "label_vn": "08/12 10:00 (VN)",
+      "label_utc": "08 Dec 03:00 UTC",
       "is_anchor": false,
       "heatmap_png": "data/wind_39h.png",
       "velocity_json": "data/velocity_39h.json",
@@ -897,64 +897,64 @@
           "name": "Bạch Long Vĩ",
           "lat": 20.13,
           "lon": 107.72,
-          "w_ms": 2.3,
-          "dir_deg": 314.0
+          "w_ms": 5.6,
+          "dir_deg": 241.0
         },
         {
           "name": "Hoàng Sa",
           "lat": 16.53,
           "lon": 111.62,
-          "w_ms": 3.7,
-          "dir_deg": 270.0
+          "w_ms": 4.6,
+          "dir_deg": 313.0
         },
         {
           "name": "Đà Nẵng",
           "lat": 16.07,
           "lon": 108.22,
-          "w_ms": 2.0,
-          "dir_deg": 318.0
+          "w_ms": 2.3,
+          "dir_deg": 295.0
         },
         {
           "name": "Phú Quý",
           "lat": 10.52,
           "lon": 108.93,
-          "w_ms": 2.2,
-          "dir_deg": 261.0
+          "w_ms": 1.5,
+          "dir_deg": 292.0
         },
         {
           "name": "Trường Sa",
           "lat": 8.64,
           "lon": 111.92,
-          "w_ms": 2.7,
-          "dir_deg": 275.0
+          "w_ms": 2.2,
+          "dir_deg": 288.0
         },
         {
           "name": "Côn Đảo",
           "lat": 8.68,
           "lon": 106.6,
-          "w_ms": 2.9,
-          "dir_deg": 261.0
+          "w_ms": 2.3,
+          "dir_deg": 312.0
         },
         {
           "name": "Hải Phòng",
           "lat": 20.85,
           "lon": 106.68,
-          "w_ms": 1.8,
-          "dir_deg": 274.0
+          "w_ms": 4.7,
+          "dir_deg": 239.0
         },
         {
           "name": "TP. Hồ Chí Minh",
           "lat": 10.77,
           "lon": 106.7,
-          "w_ms": 1.8,
-          "dir_deg": 292.0
+          "w_ms": 2.7,
+          "dir_deg": 336.0
         }
       ]
     },
     {
       "lead_h": 42,
-      "label_vn": "08/12 01:00 (VN)",
-      "label_utc": "07 Dec 18:00 UTC",
+      "label_vn": "08/12 13:00 (VN)",
+      "label_utc": "08 Dec 06:00 UTC",
       "is_anchor": false,
       "heatmap_png": "data/wind_42h.png",
       "velocity_json": "data/velocity_42h.json",
@@ -964,191 +964,191 @@
           "name": "Bạch Long Vĩ",
           "lat": 20.13,
           "lon": 107.72,
-          "w_ms": 2.2,
-          "dir_deg": 309.0
+          "w_ms": 5.8,
+          "dir_deg": 240.0
         },
         {
           "name": "Hoàng Sa",
           "lat": 16.53,
           "lon": 111.62,
-          "w_ms": 3.7,
-          "dir_deg": 268.0
+          "w_ms": 4.4,
+          "dir_deg": 312.0
         },
         {
           "name": "Đà Nẵng",
           "lat": 16.07,
           "lon": 108.22,
-          "w_ms": 2.0,
-          "dir_deg": 318.0
+          "w_ms": 2.3,
+          "dir_deg": 297.0
         },
         {
           "name": "Phú Quý",
           "lat": 10.52,
           "lon": 108.93,
-          "w_ms": 2.2,
-          "dir_deg": 261.0
+          "w_ms": 1.5,
+          "dir_deg": 291.0
         },
         {
           "name": "Trường Sa",
           "lat": 8.64,
           "lon": 111.92,
-          "w_ms": 2.7,
-          "dir_deg": 269.0
+          "w_ms": 2.2,
+          "dir_deg": 285.0
         },
         {
           "name": "Côn Đảo",
           "lat": 8.68,
           "lon": 106.6,
-          "w_ms": 2.8,
-          "dir_deg": 260.0
+          "w_ms": 2.3,
+          "dir_deg": 311.0
         },
         {
           "name": "Hải Phòng",
           "lat": 20.85,
           "lon": 106.68,
-          "w_ms": 1.8,
-          "dir_deg": 267.0
+          "w_ms": 4.8,
+          "dir_deg": 237.0
         },
         {
           "name": "TP. Hồ Chí Minh",
           "lat": 10.77,
           "lon": 106.7,
-          "w_ms": 1.8,
-          "dir_deg": 291.0
+          "w_ms": 2.7,
+          "dir_deg": 335.0
         }
       ]
     },
     {
       "lead_h": 45,
-      "label_vn": "08/12 04:00 (VN)",
-      "label_utc": "07 Dec 21:00 UTC",
+      "label_vn": "08/12 16:00 (VN)",
+      "label_utc": "08 Dec 09:00 UTC",
       "is_anchor": false,
       "heatmap_png": "data/wind_45h.png",
       "velocity_json": "data/velocity_45h.json",
-      "max_wind_ms": 8.1,
-      "stations": [
-        {
-          "name": "Bạch Long Vĩ",
-          "lat": 20.13,
-          "lon": 107.72,
-          "w_ms": 2.2,
-          "dir_deg": 305.0
-        },
-        {
-          "name": "Hoàng Sa",
-          "lat": 16.53,
-          "lon": 111.62,
-          "w_ms": 3.7,
-          "dir_deg": 267.0
-        },
-        {
-          "name": "Đà Nẵng",
-          "lat": 16.07,
-          "lon": 108.22,
-          "w_ms": 2.0,
-          "dir_deg": 317.0
-        },
-        {
-          "name": "Phú Quý",
-          "lat": 10.52,
-          "lon": 108.93,
-          "w_ms": 2.2,
-          "dir_deg": 260.0
-        },
-        {
-          "name": "Trường Sa",
-          "lat": 8.64,
-          "lon": 111.92,
-          "w_ms": 2.8,
-          "dir_deg": 265.0
-        },
-        {
-          "name": "Côn Đảo",
-          "lat": 8.68,
-          "lon": 106.6,
-          "w_ms": 2.8,
-          "dir_deg": 259.0
-        },
-        {
-          "name": "Hải Phòng",
-          "lat": 20.85,
-          "lon": 106.68,
-          "w_ms": 1.9,
-          "dir_deg": 261.0
-        },
-        {
-          "name": "TP. Hồ Chí Minh",
-          "lat": 10.77,
-          "lon": 106.7,
-          "w_ms": 1.8,
-          "dir_deg": 290.0
-        }
-      ]
-    },
-    {
-      "lead_h": 48,
-      "label_vn": "08/12 07:00 (VN)",
-      "label_utc": "08 Dec 00:00 UTC",
-      "is_anchor": true,
-      "heatmap_png": "data/wind_48h.png",
-      "velocity_json": "data/velocity_48h.json",
       "max_wind_ms": 8.0,
       "stations": [
         {
           "name": "Bạch Long Vĩ",
           "lat": 20.13,
           "lon": 107.72,
-          "w_ms": 2.1,
-          "dir_deg": 301.0
+          "w_ms": 5.9,
+          "dir_deg": 238.0
         },
         {
           "name": "Hoàng Sa",
           "lat": 16.53,
           "lon": 111.62,
-          "w_ms": 3.8,
-          "dir_deg": 265.0
+          "w_ms": 4.3,
+          "dir_deg": 310.0
         },
         {
           "name": "Đà Nẵng",
           "lat": 16.07,
           "lon": 108.22,
-          "w_ms": 2.0,
-          "dir_deg": 316.0
+          "w_ms": 2.3,
+          "dir_deg": 298.0
         },
         {
           "name": "Phú Quý",
           "lat": 10.52,
           "lon": 108.93,
-          "w_ms": 2.2,
-          "dir_deg": 259.0
+          "w_ms": 1.4,
+          "dir_deg": 290.0
         },
         {
           "name": "Trường Sa",
           "lat": 8.64,
           "lon": 111.92,
-          "w_ms": 2.9,
-          "dir_deg": 261.0
+          "w_ms": 2.3,
+          "dir_deg": 282.0
         },
         {
           "name": "Côn Đảo",
           "lat": 8.68,
           "lon": 106.6,
-          "w_ms": 2.8,
-          "dir_deg": 258.0
+          "w_ms": 2.3,
+          "dir_deg": 310.0
         },
         {
           "name": "Hải Phòng",
           "lat": 20.85,
           "lon": 106.68,
-          "w_ms": 2.0,
-          "dir_deg": 257.0
+          "w_ms": 5.0,
+          "dir_deg": 236.0
         },
         {
           "name": "TP. Hồ Chí Minh",
           "lat": 10.77,
           "lon": 106.7,
-          "w_ms": 1.8,
-          "dir_deg": 288.0
+          "w_ms": 2.7,
+          "dir_deg": 335.0
+        }
+      ]
+    },
+    {
+      "lead_h": 48,
+      "label_vn": "08/12 19:00 (VN)",
+      "label_utc": "08 Dec 12:00 UTC",
+      "is_anchor": true,
+      "heatmap_png": "data/wind_48h.png",
+      "velocity_json": "data/velocity_48h.json",
+      "max_wind_ms": 7.9,
+      "stations": [
+        {
+          "name": "Bạch Long Vĩ",
+          "lat": 20.13,
+          "lon": 107.72,
+          "w_ms": 6.0,
+          "dir_deg": 237.0
+        },
+        {
+          "name": "Hoàng Sa",
+          "lat": 16.53,
+          "lon": 111.62,
+          "w_ms": 4.2,
+          "dir_deg": 308.0
+        },
+        {
+          "name": "Đà Nẵng",
+          "lat": 16.07,
+          "lon": 108.22,
+          "w_ms": 2.3,
+          "dir_deg": 299.0
+        },
+        {
+          "name": "Phú Quý",
+          "lat": 10.52,
+          "lon": 108.93,
+          "w_ms": 1.4,
+          "dir_deg": 287.0
+        },
+        {
+          "name": "Trường Sa",
+          "lat": 8.64,
+          "lon": 111.92,
+          "w_ms": 2.3,
+          "dir_deg": 278.0
+        },
+        {
+          "name": "Côn Đảo",
+          "lat": 8.68,
+          "lon": 106.6,
+          "w_ms": 2.3,
+          "dir_deg": 308.0
+        },
+        {
+          "name": "Hải Phòng",
+          "lat": 20.85,
+          "lon": 106.68,
+          "w_ms": 5.1,
+          "dir_deg": 235.0
+        },
+        {
+          "name": "TP. Hồ Chí Minh",
+          "lat": 10.77,
+          "lon": 106.7,
+          "w_ms": 2.6,
+          "dir_deg": 334.0
         }
       ]
     }
